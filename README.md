@@ -1,35 +1,18 @@
-# 💫 About Me:
- Hi! I’m Naman, a Computer Science & Engineering student at Manipal University Jaipur with a strong interest in software development, full-stack development, and AI-powered applications.<br><br>I enjoy building practical projects that solve real-world problems, from desktop-based management systems to AI-driven applications and multilingual voice assistants. I’m particularly interested in developing scalable backends, intuitive user experiences, database-driven applications, and intelligent systems.<br><br> My current tech stack includes Java, Python, JavaScript, SQL, React.js, Node.js, Express.js, Flask, MySQL, and MongoDB. I also work with Git, GitHub, VS Code, IntelliJ IDEA, and other developer tools.<br><br> I’m currently exploring Artificial Intelligence, Machine Learning, Full-Stack Development, Backend Engineering, and system design, while continuously improving my problem-solving and Data Structures & Algorithms skills.<br><br> I like turning ideas into working products, experimenting with new technologies, and learning through hands-on projects. I’m always open to collaborating on interesting software, AI, and open-source projects.<br><br> Currently learning, building, and trying to become a better developer one project at a time.<br><br>Let’s build something meaningful! 🚀
+# Hi, I'm Naman 👋
 
+CS undergrad at Manipal University Jaipur (CGPA 9.0). I like building backend systems that stay correct when things break, and proving it with tests.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Naman Pardasani) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pardasaninaman@gmail.com) 
+## Featured projects
 
-## 🧩 LeetCode:
+- **[NebulaDB](https://github.com/namanpardasani/nebulaDB)**: a Redis-compatible database written from scratch in Go (LSM tree, WAL, Raft). Survived 3,000 kill -9 crashes with 0 acknowledged writes lost.
+- **[Zerodrift](https://github.com/namanpardasani/zerodrift)**: a payments backend with a double-entry ledger, idempotent APIs and Kafka sagas. Chaos-tested with 167 injected faults: money conserved to the paisa.
+- **[CodeAtlas](https://github.com/namanpardasani/codeatlas)**: predicts what a pull request will break (call graphs + git history), with a GitHub App and an MCP server for AI agents.
+- **[FlagForge](https://github.com/namanpardasani/flagforge)**: a multi-tenant feature-flag platform with hash-based rollouts, A/B experiments and a local-evaluation SDK.
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Naman_Pardasani?theme=dark)](https://leetcode.com/u/Naman_Pardasani/)
+## Tech I work with
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=namanpardasani&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=namanpardasani&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=namanpardasani&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+TypeScript · Go · Python · Java · Node.js · NestJS · React · PostgreSQL · Redis · Kafka · Docker · Kubernetes
 
----
-[![](https://komarev.com/ghpvc/?username=namanpardasani&icon=0&color=0)](https://visitcount.itsvg.in)
+## Find me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!--
-**namanpardasani/namanpardasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/naman-pardasani-43b21634a/) · [LeetCode](https://leetcode.com/u/Naman_Pardasani/) · pardasaninaman@gmail.com
